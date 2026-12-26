@@ -1,0 +1,27 @@
+[
+  {
+    "id": "northstar-into-the-night",
+    "num": "01",
+    "title": "Into The Night",
+    "artist": "Northstar",
+    "album": "Singles",
+    "trackNumber": 1,
+    "albumOrder": 1,
+    "albumCover": "",
+    "type": "single",
+    "isLatest": true,
+    "cover": "",
+    "audio": "",
+    "audioSrc": "",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": false,
+    "explicit": false,
+    "tags": [],
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
+  }
+]
