@@ -2,12 +2,29 @@
   "artist": "Northstar",
   "latestUrl": "latest.json",
   "featuredTrack": {
-    "title": "Into The Night",
+    "title": "Somebody's Gonna MAke It",
     "artist": "Northstar",
-    "album": "Singles",
-    "cover": "",
-    "audioSrc": "",
+    "album": "Might as Well Be You",
+    "cover": "images/covers/northstar-somebody-s-gonna-make-it-cover.png",
+    "audioSrc": "https://www.dropbox.com/scl/fi/yign1xnupqzxj8mm2bi5a/NorthStar-Somebodys-Gonna-Make-It-Humanized-Master.mp3?rlkey=twmbpjr6ip6wu8ufntm0tq7b9&raw=1",
     "videos": []
   },
-  "tracks": []
+  "tracks": [
+    {
+      "title": "This is Our Time",
+      "artist": "Northstar",
+      "album": "Might as Well Be You",
+      "cover": "images/covers/northstar-this-is-our-time-cover.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/hnbpujgyf3xlawylv4sjz/NorthStar-This-Is-Our-Time-Humanized-Master.mp3?rlkey=x8h68i3ka19uayde4dp38d8dy&raw=1",
+      "videos": []
+    },
+    {
+      "title": "Somebody's Gonna MAke It",
+      "artist": "Northstar",
+      "album": "Might as Well Be You",
+      "cover": "images/covers/northstar-somebody-s-gonna-make-it-cover.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/yign1xnupqzxj8mm2bi5a/NorthStar-Somebodys-Gonna-Make-It-Humanized-Master.mp3?rlkey=twmbpjr6ip6wu8ufntm0tq7b9&raw=1",
+      "videos": []
+    }
+  ]
 }

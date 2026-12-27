@@ -1,11 +1,11 @@
 {
-  "title": "Into The Night",
+  "title": "Somebody's Gonna MAke It",
   "artist": "Northstar",
-  "album": "Singles",
+  "album": "Might as Well Be You",
   "type": "Latest Single",
-  "cover": "",
-  "image": "",
-  "audio": "",
-  "audioSrc": "",
+  "cover": "images/covers/northstar-somebody-s-gonna-make-it-cover.png",
+  "image": "images/covers/northstar-somebody-s-gonna-make-it-cover.png",
+  "audio": "https://www.dropbox.com/scl/fi/yign1xnupqzxj8mm2bi5a/NorthStar-Somebodys-Gonna-Make-It-Humanized-Master.mp3?rlkey=twmbpjr6ip6wu8ufntm0tq7b9&raw=1",
+  "audioSrc": "https://www.dropbox.com/scl/fi/yign1xnupqzxj8mm2bi5a/NorthStar-Somebodys-Gonna-Make-It-Humanized-Master.mp3?rlkey=twmbpjr6ip6wu8ufntm0tq7b9&raw=1",
   "videos": []
 }
