@@ -9,7 +9,7 @@
     "albumOrder": 1,
     "albumCover": "",
     "type": "single",
-    "isLatest": true,
+    "isLatest": false,
     "cover": "",
     "audio": "",
     "audioSrc": "",
@@ -23,5 +23,26 @@
       "apple": "",
       "youtubeMusic": ""
     }
+  },
+  {
+    "id": "northstar-this-is-our-time",
+    "num": "01",
+    "title": "This is Our Time",
+    "artist": "Northstar",
+    "album": "Might as Well Be You",
+    "trackNumber": 1,
+    "albumOrder": 1,
+    "albumCover": "images/covers/northstar-might-as-well-be-you-ALBUM-cover.png",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/northstar-this-is-our-time-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/hnbpujgyf3xlawylv4sjz/NorthStar-This-Is-Our-Time-Humanized-Master.mp3?rlkey=x8h68i3ka19uayde4dp38d8dy&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/hnbpujgyf3xlawylv4sjz/NorthStar-This-Is-Our-Time-Humanized-Master.mp3?rlkey=x8h68i3ka19uayde4dp38d8dy&raw=1",
+    "videos": [],
+    "includeOnRadio": true,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
   }
 ]
