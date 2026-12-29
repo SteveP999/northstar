@@ -2,11 +2,11 @@
   "artist": "Northstar",
   "latestUrl": "latest.json",
   "featuredTrack": {
-    "title": "Somebody's Gonna MAke It",
+    "title": "Long Shot",
     "artist": "Northstar",
     "album": "Might as Well Be You",
-    "cover": "images/covers/northstar-somebody-s-gonna-make-it-cover.png",
-    "audioSrc": "https://www.dropbox.com/scl/fi/yign1xnupqzxj8mm2bi5a/NorthStar-Somebodys-Gonna-Make-It-Humanized-Master.mp3?rlkey=twmbpjr6ip6wu8ufntm0tq7b9&raw=1",
+    "cover": "images/covers/gold-arc-to-a-distant-star.png",
+    "audioSrc": "https://www.dropbox.com/scl/fi/llq52mzt624hxytll7elw/northstar-long-shots-MP3-mastered.mp3?rlkey=s6juud9e3p6vkunv7otyfywn2&st=pe89si6b&raw=1",
     "videos": []
   },
   "tracks": [
@@ -14,16 +14,40 @@
       "title": "This is Our Time",
       "artist": "Northstar",
       "album": "Might as Well Be You",
-      "cover": "images/covers/northstar-this-is-our-time-cover.png",
+      "cover": "images/covers/sunrise-through-open-iron-doors.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/hnbpujgyf3xlawylv4sjz/NorthStar-This-Is-Our-Time-Humanized-Master.mp3?rlkey=x8h68i3ka19uayde4dp38d8dy&raw=1",
       "videos": []
     },
     {
-      "title": "Somebody's Gonna MAke It",
+      "title": "Somebody's Gonna Make It",
       "artist": "Northstar",
       "album": "Might as Well Be You",
-      "cover": "images/covers/northstar-somebody-s-gonna-make-it-cover.png",
+      "cover": "images/covers/gold-star-through-red-edged-metal-tears.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/yign1xnupqzxj8mm2bi5a/NorthStar-Somebodys-Gonna-Make-It-Humanized-Master.mp3?rlkey=twmbpjr6ip6wu8ufntm0tq7b9&raw=1",
+      "videos": []
+    },
+    {
+      "title": "Right Here, Right Now",
+      "artist": "Northstar",
+      "album": "Might as Well Be You",
+      "cover": "images/covers/red-dial,-right-here,-right-now.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/97bzsn2u31mlpc6i8dhen/NorthStar-Right-Here-Right-Now-Humanized-Master.mp3?rlkey=m9t51rwnnu0eh1jmeyekpdmoy&raw=1",
+      "videos": []
+    },
+    {
+      "title": "Long Shot",
+      "artist": "Northstar",
+      "album": "Might as Well Be You",
+      "cover": "images/covers/gold-arc-to-a-distant-star.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/llq52mzt624hxytll7elw/northstar-long-shots-MP3-mastered.mp3?rlkey=s6juud9e3p6vkunv7otyfywn2&st=pe89si6b&raw=1",
+      "videos": []
+    },
+    {
+      "title": "Where I Belong",
+      "artist": "Northstar",
+      "album": "Might as Well Be You",
+      "cover": "images/covers/dusky-rose-mountains-and-star-reflection.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/5x5ip97pegzlogh7mn5ub/NorthStar-Where-I-Belong-Humanized-Master.mp3?rlkey=296lcsohwpvys2ynykhukm7x1&raw=1",
       "videos": []
     }
   ]
