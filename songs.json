@@ -23,7 +23,7 @@
   {
     "id": "northstar-somebody-s-gonna-make-it",
     "num": "02",
-    "title": "Somebody's Gonna MAke It",
+    "title": "Somebody's Gonna Make It",
     "artist": "Northstar",
     "album": "Might as Well Be You",
     "trackNumber": 2,
@@ -39,7 +39,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "northstar-right-here-right-now",
